@@ -234,7 +234,7 @@ function renderMenu() {
       <article class="item">
         <div class="food-art">
   <img
-    src="images/${item.id}.jpg"
+    src="${item.id}.png"
     alt="${item.name}"
     loading="lazy"
   />
